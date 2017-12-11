@@ -7,3 +7,4 @@
 ### [Config]()
 ***
 ### [API]()
+### [Sounds](https://github.com/OnlyNoobDied/TokenShop/wiki/Sounds)

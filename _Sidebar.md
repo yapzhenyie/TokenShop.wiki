@@ -2,7 +2,7 @@
 ### [Changelog]()
 ### [Installation (Coming Soon)]()
 ***
-### [Commands]()
+### [Commands](https://github.com/OnlyNoobDied/TokenShop/wiki/Commands)
 ### [Permissions]()
 ### [Config]()
 ***

@@ -32,3 +32,5 @@
  tokenshop.commands.set
  tokenshop.commands.shop
 ```
+
+Go to the [top](#tokenshop-permissions) of the page

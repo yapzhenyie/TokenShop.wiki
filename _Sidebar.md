@@ -3,7 +3,7 @@
 ### [Installation (Coming Soon)]()
 ***
 ### [Commands](https://github.com/OnlyNoobDied/TokenShop/wiki/Commands)
-### [Permissions]()
+### [Permissions](https://github.com/OnlyNoobDied/TokenShop/wiki/Permissions#tokenshop-permissions)
 ### [Config]()
 ***
 ### [API]()

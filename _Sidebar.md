@@ -4,7 +4,7 @@
 ***
 ### [Commands](https://github.com/OnlyNoobDied/TokenShop/wiki/Commands)
 ### [Permissions](https://github.com/OnlyNoobDied/TokenShop/wiki/Permissions)
-### [Config]()
+### [Configuration]()
 ***
 ### [API]()
 ### [Placeholders](https://github.com/OnlyNoobDied/TokenShop/wiki/Placeholders)

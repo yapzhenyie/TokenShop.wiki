@@ -7,4 +7,5 @@
 ### [Config]()
 ***
 ### [API]()
+### [Placeholders](https://github.com/OnlyNoobDied/TokenShop/wiki/Placeholders)
 ### [Sounds](https://github.com/OnlyNoobDied/TokenShop/wiki/Sounds)

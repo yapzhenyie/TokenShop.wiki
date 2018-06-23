@@ -22,4 +22,15 @@
 |/token set <player> <amount>|tokenshop.commands.set|Sets a player's tokens.|Yes|
 |/token shop|tokenshop.commands.shop|Bring up shop menu.|No|
 
+
+** Player Shop Commands
+|Command|Permission|Description|Usable in Console?| 
+|-+-+-|
+|/playershop additem <price>|playershop.commands.additem|Add the item you are holding to your shop.|No|
+|/playershop create|playershop.commands.create|Create a shop of your own.|No|
+|/playershop delete [player]|playershop.commands.delete|Delete player's shop.|Yes|
+|/playershop edit|playershop.commands.edit|Edit the shop of your own.|No|
+|/playershop help [page]|playershop.commands.help|Prints PlayerShop help message.|Yes|
+|/playershop shop [player]|playershop.commands.shop|Opens the shop of a player.|No|
+
 Go to the [[#tokenshop-commands][top]] of the page

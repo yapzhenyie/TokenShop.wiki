@@ -4,7 +4,8 @@
 
 - [TokenShop](#tokenshop-tokenshop-top)
 - [Commands](#commands-tokenshopcommands-top)
-- [PlayerShop Commands](#playershop-commands-tokenshopcommands-top)
+- [PlayerShop Commands](#playershop-commands-playershopcommands-top)
+- [PlayerShop Items Limit](#playershop-items-limit-playershopitemslimit-top)
 
 ----
 </p>

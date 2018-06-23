@@ -4,8 +4,7 @@ Welcome to the TokenShop wiki. You can find all info about the plugin here.
 ***
 <p> </p>
 
-- [Features](#gadgetsmenu-features)
-- [Download](#download)
+- [Features](#features)
 - [Suggestions](#suggestions)
 - [Reporting Bugs](#reporting-bugs)
 - [Dependencies](#dependencies)

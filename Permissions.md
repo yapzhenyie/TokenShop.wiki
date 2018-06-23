@@ -2,8 +2,9 @@
 <p>Here you can find all permissions of TokenShop.</p>
 <p> </p>
 
-- [GadgetsMenu](#tokenshop-tokenshop-top)
+- [TokenShop](#tokenshop-tokenshop-top)
 - [Commands](#commands-tokenshopcommands-top)
+- [PlayerShop Commands](#playershop-commands-tokenshopcommands-top)
 
 ----
 </p>
@@ -15,6 +16,9 @@
  tokenshop.category.*
  tokenshop.buy.*
  tokenshop.sell.*
+ playershop.open
+ playershop.commands.*
+ playershop.itemslimit.*
 ```
 
 ### Commands (tokenshop.commands.*) ([top](#tokenshop-permissions))
@@ -31,6 +35,30 @@
  tokenshop.commands.remove
  tokenshop.commands.set
  tokenshop.commands.shop
+```
+
+### PlayerShop Commands (playershop.commands.*) ([top](#tokenshop-permissions))
+```
+ playershop.commands.additem
+ playershop.commands.create
+ playershop.commands.delete
+ playershop.commands.deleteothers - Delete other player's shop.
+ playershop.commands.edit
+ playershop.commands.help
+ playershop.commands.shop
+```
+
+### PlayerShop Items Limit (playershop.itemslimit.*) ([top](#tokenshop-permissions))
+```
+ playershop.itemslimit.5
+ playershop.itemslimit.10
+ playershop.itemslimit.15
+ playershop.itemslimit.20
+ playershop.itemslimit.25
+
+playershop.itemslimit.#
+You can replace # with any amounts.
+
 ```
 
 Go to the [top](#tokenshop-permissions) of the page

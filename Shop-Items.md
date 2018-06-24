@@ -1,4 +1,4 @@
-# Shop Items
+# Creating Shop Items
 
 You can simply add items by reference example. </p>
 Make sure you have read the whole page before creating items.
@@ -20,14 +20,14 @@ Make sure you have read the whole page before creating items.
 
 <p> </p>
 
-## DisplayName ([top](#shop-items))
+## DisplayName ([top](#create-shop-items))
 ```
 # The displayName of the item.
 # Leave it blank, if you want to display the default name of that item.
 DisplayName: '&eStone'
 ```
 
-## Material ([top](#shop-items))
+## Material ([top](#create-shop-items))
 ```
 # The material of the item.
 # Material Format: [Material ID]:[Material Data]
@@ -35,7 +35,7 @@ DisplayName: '&eStone'
 Material: '1:0'
 ```
 
-## SpawnEggs, Potions, PlayerHeads ([top](#shop-items))
+## SpawnEggs, Potions, PlayerHeads ([top](#create-shop-items))
 * SpawnEggs
 ```
 # The material of the item.
@@ -74,28 +74,28 @@ You just need to copy these thing as [texture].
 eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 ```
 
-## Quantity ([top](#shop-items))
+## Quantity ([top](#create-shop-items))
 ```
 # You can remove this if don't want to change the amount.
 # Default setting is '1', if you didn't modify it.
 Quantity: 32
 ```
 
-## Buy Price ([top](#shop-items))
+## Buy Price ([top](#create-shop-items))
 ```
 # How many tokens should be taken from player when they purchase.
 # Set to 0 means player can buy this item for free.
 Buy-Price: 50
 ```
 
-## Sell Price ([top](#shop-items))
+## Sell Price ([top](#create-shop-items))
 ```
 # How many tokens player will receive when they sell item back to shop.
 # # Set to 0 means player can sell this item for free.
 Sell-Price: 2
 ```
 
-## Permissions ([top](#shop-items))
+## Permissions ([top](#create-shop-items))
 ```
 # Setup these infos if require permission to buy/sell this item.
 Required-Permission:
@@ -107,14 +107,14 @@ Required-Permission:
     Permission: tokenshop.sell.building.stone
 ```
 
-## Give Item ([top](#shop-items))
+## Give Item ([top](#create-shop-items))
 ```
 # You can remove this section if you want to give player this item.
 # Default setting is 'true'.
 Give-Item: false
 ```
 
-## Commands ([top](#shop-items))
+## Commands ([top](#create-shop-items))
 ```
 # Execute commands when player successful purchase this item.
 # You can add your own commands.
@@ -122,7 +122,7 @@ Commands:
 - 'give {PLAYER} minecraft:sand 64 0'
 ```
 
-## Enchantments ([top](#shop-items))
+## Enchantments ([top](#create-shop-items))
 ```
 # For the enchantment ids visit http://minecraft.gamepedia.com/Enchanting
 # Enchantment Format: [Enchantment ID];[Enchantment Level]
@@ -131,7 +131,7 @@ Enchantments:
 - 34;4
 ```
 
-## Lore ([top](#shop-items))
+## Lore ([top](#create-shop-items))
 ```
 Lore:
 - '&7Left-Click to buy 32 stone.'
@@ -141,7 +141,7 @@ Lore:
 
 
 
-## Examples ([top](#shop-items))
+## Examples ([top](#create-shop-items))
 ```
 # You can simply add items by reference example.
 Items:
@@ -210,4 +210,4 @@ Iron-Sword:
     - 20;1
 ```
 
-Go to the [top](#shop-items) of the page
+Go to the [top](#create-shop-items) of the page

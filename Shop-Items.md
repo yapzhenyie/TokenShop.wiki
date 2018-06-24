@@ -5,17 +5,19 @@ Make sure you have read the whole page before creating items.
 <p> </p>
 
 - [DisplayName](#displayname-top)
-- [Material](#material)
-- [SpawnEggs, Potions, PlayerHeads](#spawneggs-potions-playerheads)
-- [Quantity](#quantity)
-- [Buy-Price](#buy-price)
-- [Sell-Price](#sell-price)
-- [Permissions](#permissions)
-- [Give Item](#give-item)
-- [Commands](#commands)
-- [Enchantments](#enchantments)
-- [Lore](#lore)
+- [Material](#material-top)
+- [SpawnEggs, Potions, PlayerHeads](#spawneggs-potions-playerheads-top)
+- [Quantity](#quantity-top)
+- [Buy-Price](#buy-price-top)
+- [Sell-Price](#sell-price-top)
+- [Permissions](#permissions-top)
+- [Give Item](#give-item-top)
+- [Commands](#commands-top)
+- [Enchantments](#enchantments-top)
+- [Lore](#lore-top)
 
+
+- [Example](#example-top)
 ----
 
 <p> </p>
@@ -27,7 +29,7 @@ Make sure you have read the whole page before creating items.
 DisplayName: '&eStone'
 ```
 
-## Material
+## Material ([top](#shop-items))
 ```
 # The material of the item.
 # Material Format: [Material ID]:[Material Data]
@@ -35,7 +37,7 @@ DisplayName: '&eStone'
 Material: '1:0'
 ```
 
-## SpawnEggs, Potions, PlayerHeads
+## SpawnEggs, Potions, PlayerHeads ([top](#shop-items))
 * SpawnEggs
 ```
 # The material of the item.
@@ -74,28 +76,28 @@ You just need to copy these thing as [texture].
 eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 ```
 
-## Quantity
+## Quantity ([top](#shop-items))
 ```
 # You can remove this if don't want to change the amount.
 # Default setting is '1', if you didn't modify it.
 Quantity: 32
 ```
 
-## Buy Price
+## Buy Price ([top](#shop-items))
 ```
 # How many tokens should be taken from player when they purchase.
 # Set to 0 means player can buy this item for free.
 Buy-Price: 50
 ```
 
-## Sell Price
+## Sell Price ([top](#shop-items))
 ```
 # How many tokens player will receive when they sell item back to shop.
 # # Set to 0 means player can sell this item for free.
 Sell-Price: 2
 ```
 
-## Permissions
+## Permissions ([top](#shop-items))
 ```
 # Setup these infos if require permission to buy/sell this item.
 Required-Permission:
@@ -107,14 +109,14 @@ Required-Permission:
     Permission: tokenshop.sell.building.stone
 ```
 
-## Give Item
+## Give Item ([top](#shop-items))
 ```
 # You can remove this section if you want to give player this item.
 # Default setting is 'true'.
 Give-Item: false
 ```
 
-## Commands
+## Commands ([top](#shop-items))
 ```
 # Execute commands when player successful purchase this item.
 # You can add your own commands.
@@ -122,19 +124,92 @@ Commands:
 - 'give {PLAYER} minecraft:sand 64 0'
 ```
 
-## Enchantments
+## Enchantments ([top](#shop-items))
 ```
 # For the enchantment ids visit http://minecraft.gamepedia.com/Enchanting
 # Enchantment Format: [Enchantment ID];[Enchantment Level]
 Enchantments:
-- 32;3
-- 34;2
+- 32;5
+- 34;4
 ```
 
-## Lore
+## Lore ([top](#shop-items))
 ```
 Lore:
 - '&7Left-Click to buy 32 stone.'
 - '&7Right-Click to sell 32 stone.'
 
 ```
+
+
+
+## Examples ([top](#shop-items))
+```
+# You can simply add items by reference example.
+Items:
+  Stone:
+    # The displayName of the item.
+    # Leave it blank, if you want to display the default name of that item.
+    DisplayName: '&eStone'
+    # The material of the item.
+    # Material Format: [Material ID]:[Material Data]
+    # Skull Head Format: head:[texture]
+    Material: '1:0'
+    # You can remove this if don't want to change the amount.
+    # Default setting is '1', if you didn't modify it.
+    Quantity: 32
+    # How many tokens should be taken from player when they purchase.
+    Buy-Price: 50
+    # How many tokens player will receive when they sell item back to shop.
+    Sell-Price: 2
+    # Setup these infos if require permission to buy/sell this item.
+    Required-Permission:
+      Buy-Permission:
+        Enabled: true
+        Permission: tokenshop.buy.building.dirt
+      Sell-Permission:
+        Enabled: true
+        Permission: tokenshop.sell.building.dirt
+    Lore:
+    - '&7Click to buy 32 stone.'
+  Grass:
+    Material: '2:0'
+    Quantity: 32
+    Buy-Price: 65
+    Sell-Price: 5
+  Sand:
+    Material: '12:0'
+    Quantity: 64
+    Buy-Price: 55
+    Sell-Price: 3
+    # You can remove this section if you want to give player this item.
+    # Default setting is 'true'.
+    Give-Item: false
+    # Execute commands when player successful purchase this item.
+    # You can add your own commands.
+    Commands:
+    - 'give {PLAYER} minecraft:sand 64 0'
+  Oak:
+    Material: '17:0'
+    Quantity: 5
+    # Set to 0 means player can buy this item for free.
+    Buy-Price: 0
+    # Set to 0 means player can sell this item for free.
+    Sell-Price: 0
+  Santa:
+    DisplayName: '&eSanta Head'
+    # Skull Head Format: head:[texture]
+    Material: 'head:7d6b32a9412fc12bf458f14368b1969c0bc913d3027fb66e11a4baf28398ad'
+    Quantity: 1
+    Buy-Price: 50
+Iron-Sword:
+    Material: '267:0'
+    Quantity: 1
+    Buy-Price: 300
+    Enchantments:
+    - 16;3
+    - 19;2
+    - 20;1
+```
+
+Go to the [top](#shop-items) of the page

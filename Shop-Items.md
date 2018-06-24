@@ -15,7 +15,10 @@ Make sure you have read the whole page before creating items.
 - [Commands](#commands-top)
 - [Enchantments](#enchantments-top)
 - [Lore](#lore-top)
-- [Example](#example-top)
+
+<p> </p>
+
+- [Examples](#examples-top)
 ----
 
 <p> </p>

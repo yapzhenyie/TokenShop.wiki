@@ -1,6 +1,6 @@
 # Shop Items
 
-You can simply add items by reference example.
+You can simply add items by reference example. </p>
 Make sure you have read the whole page before creating items.
 <p> </p>
 

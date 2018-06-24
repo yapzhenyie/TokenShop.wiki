@@ -6,7 +6,7 @@
 ### [Permissions](https://github.com/OnlyNoobDied/TokenShop/wiki/Permissions)
 ### [Configuration](https://github.com/OnlyNoobDied/TokenShop/wiki/Configuration)
 ***
-### [Shop Items](https://github.com/OnlyNoobDied/TokenShop/wiki)
+### [Shop Items](https://github.com/OnlyNoobDied/TokenShop/wiki/Shop-Items)
 ### [Player Shop](https://github.com/OnlyNoobDied/TokenShop/wiki)
 ***
 ### [API]()

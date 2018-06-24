@@ -6,7 +6,7 @@ Make sure you have read the whole page before creating items.
 
 - [DisplayName](#displayname-top)
 - [Material](#material)
-- [SpawnEggs, Potions, PlayerHeads](#SpawnEggs-Potions-PlayerHeads)
+- [SpawnEggs, Potions, PlayerHeads](#spawneggs-potions-playerheads)
 - [Quantity](#quantity)
 - [Buy-Price](#buy-price)
 - [Sell-Price](#sell-price)

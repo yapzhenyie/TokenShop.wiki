@@ -4,14 +4,14 @@ You can simply add items by reference example.
 Make sure you have read the whole page before creating items.
 <p> </p>
 
-- [DisplayName](#displayname)
+- [DisplayName](#displayname-top)
 - [Material](#material)
-- [SpawnEggs, Potions, PlayerHeads](#example)
+- [SpawnEggs, Potions, PlayerHeads](#SpawnEggs-Potions-PlayerHeads)
 - [Quantity](#quantity)
-- [Buy-Price](#buyprice)
-- [Sell-Price](#sellprice)
+- [Buy-Price](#buy-price)
+- [Sell-Price](#sell-price)
 - [Permissions](#permissions)
-- [Give Item](#giveitem)
+- [Give Item](#give-item)
 - [Commands](#commands)
 - [Enchantments](#enchantments)
 - [Lore](#lore)
@@ -20,7 +20,7 @@ Make sure you have read the whole page before creating items.
 
 <p> </p>
 
-## DisplayName
+## DisplayName ([top](#shop-items))
 ```
 # The displayName of the item.
 # Leave it blank, if you want to display the default name of that item.
@@ -57,13 +57,15 @@ Material: '438:8201'
 # Skull Head Format: head:[texture]
 Material: 'head:eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35'
 ```
-* How to get a player's skin texture? You can get a player's skin texture using "Skin Texture finder".
+* How to get a player's skin texture?
+You can get a player's skin texture using "Skin Texture finder".
  1) Install this software in your computer. [Link](https://www.dropbox.com/s/0kq5eelmw4vqefs/Skin%20Texture%20Finder.jar?dl=1)
  2) Type player's username or paste the "Give-Code" copied from [minecraft-heads.com](https://minecraft-heads.com).
  3) Copy the URL and paste it into the file.
 
 Here is a sample of an URL
 </p>
+
  http://textures.minecraft.net/texture/eb7af9e4411217c7de9c60acbd3c3fd6519783332a1b3bc56fbfce90721ef35
 </p>
 

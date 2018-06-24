@@ -1,6 +1,6 @@
 ### [Home](https://github.com/OnlyNoobDied/TokenShop/wiki)
 ### [Changelog](https://github.com/OnlyNoobDied/TokenShop/wiki/Changelog)
-### [Installation (Coming Soon)]()
+### [Installation](https://github.com/OnlyNoobDied/TokenShop/wiki/Installation)
 ***
 ### [Commands](https://github.com/OnlyNoobDied/TokenShop/wiki/Commands)
 ### [Permissions](https://github.com/OnlyNoobDied/TokenShop/wiki/Permissions)

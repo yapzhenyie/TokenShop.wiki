@@ -7,8 +7,8 @@
 ### [Configuration](https://github.com/OnlyNoobDied/TokenShop/wiki/Configuration)
 ***
 ### [Shop Items](https://github.com/OnlyNoobDied/TokenShop/wiki/Shop-Items)
-### [Player Shop](https://github.com/OnlyNoobDied/TokenShop/wiki)
+### [Player Shop (Coming Soon)](https://github.com/OnlyNoobDied/TokenShop/wiki)
 ***
-### [API]()
+### [API (Coming Soon)]()
 ### [Placeholders](https://github.com/OnlyNoobDied/TokenShop/wiki/Placeholders)
 ### [Sounds](https://github.com/OnlyNoobDied/TokenShop/wiki/Sounds)

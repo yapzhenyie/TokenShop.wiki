@@ -69,4 +69,28 @@ If you like this plugin, please consider giving us a donation to support us. </p
 
 or send money(Pay for goods or services) via paypal to this email: yapzhenyie2014@gmail.com
 
+
+
+
+## Screenshots
+Main Page: </p>
+![Main Page](https://i.imgur.com/tZiTtaI.png)
+<p> </p>
+
+Player Shop: </p>
+![Player Shop](https://i.imgur.com/iIlwsCp.png)
+<p> </p>
+
+![Edit Mode](https://i.imgur.com/CV4bh3W.png)
+<p> </p>
+
+![Items Expired](https://i.imgur.com/Gow1FGo.png)
+<p> </p>
+
+![Item Lore](https://i.imgur.com/CEqiv1V.png)
+<p> </p>
+
+![Item Expired Lore](https://i.imgur.com/5aJcx0b.png)
+<p> </p>
+
 Go to the [top](#tokenshop-wiki) of the page
